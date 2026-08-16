@@ -2,7 +2,7 @@ import re
 import pandas as pd
 
 def parse_logs():
-    pattern = r"((?:\d{1,4}(?:-\d{2})+))[\ ]((?:\d{1,2}(?::\d{2})+))[\ ](INFO|WARNING|ERROR)[\ ]([a-záéíóúñ ]+)(?=\n)"
+    pattern = r"(?<=\n)(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2}:\d{2}) (INFO|WARNING|ERROR) ([a-z ]+)(?=\n)"
 
     with open("data/raw/logs.txt", "r", encoding="utf-8") as file:
         text = file.read()

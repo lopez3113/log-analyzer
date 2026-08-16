@@ -1,8 +1,8 @@
-\# Log Analyzer
+# Log Analyzer
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -14,13 +14,13 @@ The application uses regular expressions to extract four fields from each log en
 
 
 
-\* Date
+* Date
 
-\* Time
+* Time
 
-\* Log level
+* Log level
 
-\* Message
+* Message
 
 
 
@@ -28,61 +28,44 @@ The extracted data is stored in a pandas DataFrame, exported to a CSV file, and 
 
 
 
-\## Project Structure
 
-
+## Project Structure
 
 ```text
-
 log-analyzer/
-
 ├── data/
-
 │   ├── raw/
-
-│   │   └── logs.txt
-
+│   │   └── logs.txt          # Original raw log data
 │   └── processed/
-
-│       └── logs.csv
-
-├── outputs/
-
-├── src/
-
-│   ├── \_\_init\_\_.py
-
-│   ├── main.py
-
-│   └── parser.py
-
-├── tests/
-
-├── .gitignore
-
-├── requirements.txt
-
-└── README.md
-
+│       └── logs.csv          # Structured results produced by the application
+├── outputs/                  # Folder reserved for additional output files
+├── src/                      # Contains the Python source code
+│   ├── __init__.py           # Marks src as a Python package
+│   ├── main.py               # Runs the application
+│   └── parser.py             # Contains the log-parsing logic
+├── tests/                    # Folder reserved for automated tests
+├── .gitignore                # Specifies files and folders Git should not track
+├── requirements.txt          # Lists the Python packages and dependencies required
+└── README.md                 # Explains the project, its structure, setup, and usage
 ```
 
 
 
-\## Technologies
+## Technologies
 
 
 
-\* Python
+* Python
 
-\* Regular Expressions (Regex)
+* Regular Expressions (Regex)
 
-\* pandas
+* pandas
 
-\* Git
+* Git
 
 
 
-\## How It Works
+## How It Works
 
 
 
@@ -94,23 +77,23 @@ The application follows this process:
 
 Raw log file
 
-&#x20;   ↓
+   ↓
 
 Regex parsing
 
-&#x20;   ↓
+   ↓
 
 Structured data
 
-&#x20;   ↓
+   ↓
 
 pandas DataFrame
 
-&#x20;   ↓
+   ↓
 
 CSV export
 
-&#x20;   ↓
+   ↓
 
 Log-level statistics
 
@@ -123,20 +106,15 @@ The parser extracts the following fields:
 
 
 | Field     | Description                     |
-
 | --------- | ------------------------------- |
-
 | `date`    | Date of the log entry           |
-
 | `time`    | Time of the log entry           |
-
 | `level`   | Log severity level              |
-
 | `message` | Description of the logged event |
 
 
 
-\## Setup
+## Setup
 
 
 
@@ -152,7 +130,7 @@ pip install -r requirements.txt
 
 
 
-\## Running the Application
+## Running the Application
 
 
 
@@ -184,17 +162,17 @@ It also prints:
 
 
 
-\* Total number of log entries
+* Total number of log entries
 
-\* Number of `INFO` entries
+* Number of `INFO` entries
 
-\* Number of `WARNING` entries
+* Number of `WARNING` entries
 
-\* Number of `ERROR` entries
+* Number of `ERROR` entries
 
 
 
-\## Example Output
+## Example Output
 
 
 
@@ -222,7 +200,7 @@ The resulting DataFrame contains 8 records and 4 columns:
 
 ```text
 
-&#x20;        date      time    level                      message
+        date      time    level                      message
 
 0  2026-08-08  08:15:10     INFO          User john logged in
 
@@ -244,7 +222,7 @@ The resulting DataFrame contains 8 records and 4 columns:
 
 
 
-\## Project Status
+## Project Status
 
 
 
